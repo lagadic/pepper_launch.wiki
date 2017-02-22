@@ -1,5 +1,5 @@
 # Objective:   
-Test SLAM algorithm with Pepper. Possibly using the camera and the depth sensor
+Test SLAM algorithms with Pepper. Possibly using the camera and the depth sensor.
 
 ## SLAM algorithms: 
 * [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2)   
