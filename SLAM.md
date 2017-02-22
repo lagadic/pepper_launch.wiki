@@ -8,4 +8,6 @@ Test SLAM algorithms with Pepper. Possibly using the camera and the depth sensor
 * [Gmapping](http://wiki.ros.org/gmapping)   
 The gmapping package provides laser-based SLAM (Simultaneous Localization and Mapping), as a ROS node called slam_gmapping. Using slam_gmapping, you can create a 2-D occupancy grid map (like a building floorplan) from laser and pose data collected by a mobile robot.   
 * [amcl](http://wiki.ros.org/amcl)   
-probabilistic localization system for a robot moving in 2D
+Probabilistic localization system for a robot moving in 2D.
+* [RTABMAP](http://wiki.ros.org/rtabmap_ros)   
+RGB-D SLAM approach based on a global loop closure detector with real-time constraints.
