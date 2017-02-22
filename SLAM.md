@@ -1,0 +1,8 @@
+# Objective:
+Test SLAM algorithm with Pepper. Possibly using the camera and the depth sensor
+
+## SLAM algorithm:
+* [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2): real-time SLAM library for Monocular, Stereo and RGB-D cameras that computes the camera trajectory and a sparse 3D reconstruction.
+ * Example: [Salt-Pepper Project](https://www.youtube.com/watch?v=evFsnWH_bpY) with [video](https://www.youtube.com/watch?v=evFsnWH_bpY)
+* [Gmapping](http://wiki.ros.org/gmapping): The gmapping package provides laser-based SLAM (Simultaneous Localization and Mapping), as a ROS node called slam_gmapping. Using slam_gmapping, you can create a 2-D occupancy grid map (like a building floorplan) from laser and pose data collected by a mobile robot.
+* [amcl](http://wiki.ros.org/amcl): probabilistic localization system for a robot moving in 2D
