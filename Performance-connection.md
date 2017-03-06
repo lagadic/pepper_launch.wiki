@@ -7,3 +7,18 @@ Using pepper_robot/pepper_sensor_py:
 
 (1) NETGEAR WN203   
 (2) TP-LINK AC 1750
+
+Using naoqi_driver modified (using YUV color)
+
+|                 | Ethernet       |  WiFi 5 GHz          | 
+|-----------------|----------------|----------------------|
+|  Camera 640x480 | / Hz           | 14 Hz                | 
+| Camera 320x240  | / Hz           | 30 Hz                | 
+
+Using gstreamer and ROS
+
+|                 | Ethernet       |  WiFi 5 GHz          | 
+|-----------------|----------------|----------------------|
+|  Camera 640x480 | / Hz           | 24 Hz                | 
+| Camera 320x240  | / Hz           | 30 Hz                | 
+
