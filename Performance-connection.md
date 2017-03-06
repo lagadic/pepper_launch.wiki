@@ -20,5 +20,5 @@ Using gstreamer and ROS
 |                 | Ethernet       |  WiFi 5 GHz          | 
 |-----------------|----------------|----------------------|
 |  Camera 640x480 | / Hz           | 24 Hz                | 
-| Camera 320x240  | / Hz           | 30 Hz                | 
+| Camera 320x240  | / Hz           | 24 Hz                | 
 
