@@ -17,9 +17,7 @@ Go to Pepper web interface > Advance configuration > Alive by default OFF. Then 
 * Connect to the robot via SSH   
 * Launch streaming for the Front Camera:   
 `gst-launch-0.10 -v v4l2src device=/dev/video0 ! video/x-raw-yuv,width=640,height=480,framerate=30/1 ! ffmpegcolorspace ! jpegenc ! multipartmux! tcpserversink port=3001`
-
-and for the Bottom Camera:   
-
+ and for the Bottom Camera:   
 `gst-launch-0.10 -v v4l2src device=/dev/video0 ! video/x-raw-yuv,width=640,height=480,framerate=30/1 ! ffmpegcolorspace ! jpegenc ! multipartmux! tcpserversink port=3002`
 
 ### Publish stream with GSCam
