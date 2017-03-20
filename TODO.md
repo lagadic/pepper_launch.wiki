@@ -1,0 +1,2 @@
+# Camera Info in Naoqi_driver
+Use [camera_info_manager](http://wiki.ros.org/camera_info_manager?distro=kinetic) in naoqi_driver. See example [Camera1394](https://github.com/ros-drivers/camera1394/blob/master/src/nodes/driver1394.cpp#L80) 
