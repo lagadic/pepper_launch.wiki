@@ -1,2 +1,2 @@
 # Camera Info in Naoqi_driver
-Use [camera_info_manager](http://wiki.ros.org/camera_info_manager?distro=kinetic) in naoqi_driver. See example [Camera1394](https://github.com/ros-drivers/camera1394/blob/master/src/nodes/driver1394.cpp#L80) 
+Use [camera_info_manager](http://wiki.ros.org/camera_info_manager?distro=kinetic) in naoqi_driver. See example [Camera1394](https://github.com/ros-drivers/camera1394/blob/master/src/nodes/driver1394.cpp#L80) or [usbcamera](https://github.com/bosch-ros-pkg/usb_cam/blob/6293035f3437653dcd24c60f7ac6231e3887cabe/nodes/usb_cam_node.cpp)
