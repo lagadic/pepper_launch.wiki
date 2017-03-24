@@ -1,1 +1,1 @@
-* Recurrent YOLO for object tracking: [link](http://guanghan.info/projects/ROLO/)
+* Recurrent YOLO for object tracking: [link](http://guanghan.info/projects/ROLO/), train with custom data: [link](http://guanghan.info/blog/en/my-works/train-yolo/)
