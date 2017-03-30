@@ -1,0 +1,1 @@
+* [Multi-modal ROS-based people detection and tracking framework for mobile robots](https://github.com/spencer-project/spencer_people_tracking)
