@@ -1,1 +1,2 @@
 * [Multi-modal ROS-based people detection and tracking framework for mobile robots](https://github.com/spencer-project/spencer_people_tracking)
+* [Detecting people on a ground plane with RGB-D data using PCL](http://pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php): [slides](http://pointclouds.org/documentation/tutorials/ground_based_rgbd_people_detection.php)
